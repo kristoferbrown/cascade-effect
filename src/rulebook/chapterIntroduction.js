@@ -316,32 +316,33 @@ function ChapterIntroduction() {
             number set by the GM. You must choose a pairing of one{" "}
             <Crosslink target={linkMap.PhysicalMetabolisms}>Physical Metabolism</Crosslink> and one
             <Crosslink target={linkMap.HiddenMetabolisms}>Hidden Metabolism</Crosslink> that you will use to attempt to
-            meet the Difficulty. Challenges are fully described in Chapter 3.
+            meet the Difficulty. Challenges are fully described in the Gameplay chapter.
           </li>
           <li>
             <Crosslink target={linkMap.Effort}>Effort</Crosslink> and <Crosslink target={linkMap.Risk}>Risk</Crosslink>.
             Challenges may have an Effort level that determines how you apply your Metabolism points to it and a Risk
             level that determines if you need to roll dice. These values may be low, normal, or high, but normal is used
-            unless specified otherwise. Risk and Effort are fully described in Chapter 3.
+            unless specified otherwise. Risk and Effort are fully described in the Gameplay chapter.
           </li>
           <li>
             <Crosslink target={linkMap.AdvantageAndDisadvantage}>Advantage and Disadvantage</Crosslink>. If you can find
             a way to change the odds of success, you may get Advantage or Disadvantage. When this happens, you can
             change the Risk or Effort values in a helpful way. This is most often done by using any
             <Crosslink target={linkMap.Traits}>Traits</Crosslink> that your character might have. This is fully
-            described in Chapter 3.
+            described in the Gameplay chapter.
           </li>
           <li>
             <Crosslink target={linkMap.CascadeEvents}>Cascade Events</Crosslink>. You character may learn to induce a
-            few Cascade Events. These events are treated special Challenges that have{" "}
-            <Crosslink target={linkMap.CascadeEvents}>Metrics</Crosslink> applied to them, measuring any supernatural
-            effects they may have. Cascade Events and Metrics are fully described in Chapter 6.
+            few Cascade Events, which create overtly supernatural temporary effects. Cascade Events in general are
+            described in the Experience chapter and the details of each specific cascade event is described in the
+            Entanglements chapter.
           </li>
           <li>
             <Crosslink target={linkMap.Combat}>Combat</Crosslink>. In the dangerous world Cascade Effect characters are
             entering into, life or death conflict is inevitable. When combat occurs, gameplay breaks into turns, and the
             actions you can take become more rigidly defined. You can take one inhale action and one exhale action each
-            turn. Combat is fully described in Chapter 4, and the combat actions you can take are listed in Chapter 5.
+            turn. Combat is fully described in the Combat chapter, and the combat actions you can take are listed in the
+            Actions chapter.
           </li>
         </ul>
 
@@ -360,9 +361,9 @@ function ChapterIntroduction() {
       </Section>
       <Section header="Getting Started">
         <p>
-          The next chapter has step by step instructions for building a Cascade Effect character. Your character should
-          have some reason why they are choosing a life of adventure and danger over returning to normal life. The group
-          of characters as a whole should also have a reason to exist and stick together.
+          The Characters chapter has step by step instructions for building a Cascade Effect character. Your character
+          should have some reason why they are choosing a life of adventure and danger over returning to normal life.
+          The group of characters as a whole should also have a reason to exist and stick together.
         </p>
         <p>
           As a group, you'll also have to decide with the GM what point to start your story at. This choice determines

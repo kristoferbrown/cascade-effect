@@ -2821,21 +2821,19 @@ function ChapterEntanglements() {
           />
           <Section header="Embed Function" isInset>
             <SpecializationDescription
-              intro={<p>You can understand and create objects with artifact functions.</p>}
+              intro={<p>You can understand and create entangled objects.</p>}
               ranks={[
                 <p>
-                  You can identify and enumerate the properties of any trans-physical object you encounter by spending
-                  an hour examining it. Additionally, you can craft items out of any exotic material you have access to
-                  a sufficient amount of.
+                  By spending a few minutes examining an entangled object, even an unintuitive one, you can identify and
+                  enumerate its properties without needing to sync with it. Additionally, you can craft entangled
+                  objects with any function you meet the requirements for, but only with the Bespoke physical substrate
+                  and the Natural hidden substrate.
                 </p>,
                 <p>
-                  You can craft trans-physical equipment that grants their user the equivalent of Traits. Work with your
-                  GM to design this equipment.
+                  You can craft entangled objects with any physical substrate you meet the requirements for and with the
+                  Full Mirror hidden substrate.
                 </p>,
-                <p>
-                  You can craft trans-physical objects that mimic the properties of other specializations or cascade
-                  events. Work with your GM to design this equipment.
-                </p>,
+                <p>You can craft entangled objects with any substrate you meet the requirements for.</p>,
               ]}
             />
           </Section>
@@ -3100,18 +3098,19 @@ function ChapterEntanglements() {
               ranks={[
                 <p>
                   As an inhale action, you can create any melee weapon of a size equal to our less than your
-                  Chromodynamism rank. These weapons evaporate after combat is over. If you also have 3 ranks in
-                  Condense Matter, these weapons act is if they were made of color glass.
+                  Chromodynamism rank. These weapons evaporate after combat is over.
                 </p>,
                 <p>
                   Once per day, you can take a point of Stress to Focus to duplicate any object that you hold for a
                   minute of intense concentration. You do not have to have ranks in the Specializations that would
                   normally be required to create such an item. The duplicate is identical to the original including any
-                  digital data or forensic evidence.
+                  digital data or forensic evidence. You can not duplicate entangled objects or living things. The
+                  duplicate evaporates the next time you sleep.
                 </p>,
                 <p>
                   When you duplicate an object, you no longer need to hold it. You can do it from memory if you have
-                  seen the object in the last hour.
+                  seen the object in the last hour. Duplicates you create can be permanent, or evaporate the next time
+                  you sleep.
                 </p>,
               ]}
             />

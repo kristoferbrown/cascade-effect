@@ -11,7 +11,10 @@ const StyleDescription = ({ intro, styleName, associatedAction, rank1Bonus }) =>
           <p>Gain the first rank of a Specialization within the {styleName} style.</p>
         </>,
         <p>Gain the first rank of a Specialization within the {styleName} style.</p>,
-        <p>Gain the first rank of a Specialization within the {styleName} style.</p>,
+        <p>
+          Gain the first rank of a Specialization within the {styleName} style. Additionally, you may now spend
+          experience points to buy the first rank of any Specialization in this Style.
+        </p>,
       ]}
     />
   );

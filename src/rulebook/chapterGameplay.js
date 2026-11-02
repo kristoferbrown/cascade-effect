@@ -706,11 +706,11 @@ function ChapterGameplay() {
           </p>
           <Section header="Pushing During Challenges">
             <p>
-              You can Push at any moment, even during a challenge. When you do this, it happens while you are allocating
-              Metabolism points, before rolling any dice it counting Progress. This allows you to allocate all of a
-              Metabolism, then Push to refill it and allocate the new refilled points as well. By Pushing during a
-              Challenge you can potentially accomplish harder Goals than you normally could. You can only Push Yourself
-              one time during a single Challenge.
+              You can Push at any moment, even during a challenge. Pushing during a Challenge occurs while you are
+              allocating Metabolism points, before rolling any dice and counting Progress. This allows you to allocate
+              all of a Metabolism, then Push to refill it and allocate the newly refilled points as well. By Pushing
+              during a Challenge you can potentially accomplish harder Goals than you normally could. You can only Push
+              Yourself one time during a single Challenge.
             </p>
           </Section>
           <Section header="Push Examples">
@@ -732,9 +732,10 @@ function ChapterGameplay() {
 
       <Section header="Tracking Time">
         <p>
-          The primary way to restore spent Metabolisms is time. Time in the game terms is primarily measured in rounds,
-          scenes, and days. Other units like seconds or hours occur only inside the narrative and don't directly impact
-          game mechanics.
+          The primary way to restore spent Metabolisms is time. In game mechanics, time is primarily measured in rounds,
+          scenes, days. Other units like seconds or hours occur only inside the narrative and don't directly impact game
+          mechanics. During downtime, longer periods of time like weeks may be used to track progress on long term
+          Projects, such as crafting items or investigating a mystery.
         </p>
         <Section header="Rounds">
           <p>
@@ -750,7 +751,7 @@ function ChapterGameplay() {
             Think of them like scenes in a movie, any time the story's spotlight skips over a period of time or changes
             locations without the spotlight following the characters to the new location, the scene has changed. Scenes
             take as long as they need to in order to match the pace the narrative, but are typically a few minutes to at
-            most a few hours. Between scenes, characters typically have a chance to catch their breath.{" "}
+            most a few hours. Between scenes, characters typically have a chance to catch their breath.
           </p>
         </Section>
         <Section header="Days">
@@ -787,30 +788,91 @@ function ChapterGameplay() {
         </Section>
         <Section header="Countdowns">
           <p>
-            Countdowns are used to track when long term events or projects complete. A countdown is simply a number
-            representing an abstract duration, when the final number in the countdown is reached, the event occurs or
-            the project completes. You can represent it with tally marks, a simple number, or by drawing segments of a
-            clock to fill in. The countdown progresses to the next number when either when a certain time increment
-            passes or when requirements the GM describes are met.
+            The GM may also introduce countdowns to track time until an expected event, starting the countdown at a
+            number and decreasing it after certain intervals of in-game time, as the result of certain events, or due to
+            the results of Challenges. When the countdown reaches a 0, the event occurs.
           </p>
-          <p>
-            The GM can use countdowns to determine when an expected event occurs. For example, the next guard rotation
-            will pass by the characters in 10 minutes, the storm surge will breach the levee in 6 hours, or your hacker
-            will be ejected from the system after making 4 mistakes. The players must plan their actions accordingly.
-          </p>
-          <Section header="Long Term Projects">
+          <Section header="Projects">
             <p>
-              Countdowns can also be used to track progress towards larger projects the characters pursue. This breaks
-              the larger project into several Challenges devoted to a single Goal with a target number equal to the
-              countdown's duration. All Progress gained on Challenges done in pursuit of completing the project is
-              applied to the countdown clock, accumulating over multiple Challenges. Eventually, when total Progress
-              meets the countdown, the project is completed successfully.
+              Projects break a Goal, or Goals, into several Challenges. Projects are primarily long term, taking place
+              during extended periods of downtime. A Project allows you to work towards a long term Goal with a
+              difficulty much higher than you could reach with a single Challenge.
             </p>
             <p>
               For example, cracking the case on a complex mystery, building a solar powered community radio tower,
-              crafting new identities, or reverse engineering a mysterious artifact could all be long term projects with
-              countdown Goals of 30, only reachable by combining multiple Challenges.
+              crafting new identities, or reverse engineering a mysterious device could all be long term Projects with
+              Goals of 30, only reachable by combining multiple Challenges.
             </p>
+            <Section header="Milestones">
+              <p>
+                Projects are broken up into milestones. Each milestone has a duration set by the GM, often a longer
+                period of time like a day or a week, and is completed as a single Challenge. The duration is often one
+                day for simple Projects or one week for things that take a lot of work. When you start the milestone,
+                allocate metabolisms for the Challenge normally. At the end of the milestone's duration, resolve the
+                Challenge normally. Each point of Progress created permanently reduces the difficulty of the target
+                Goal, or one of the target goals.
+              </p>
+              <p>
+                When a Goal's difficulty reaches 0, it is accomplished. At the end of a milestone, if any difficulty
+                remains you may start another milestone towards it at any later point. You cannot start a new milestone
+                during the duration of an ongoing one, but you can have multiple ongoing Projects at the same time and
+                their reduced difficulties stay reduced even if you take a break from the Project.{" "}
+              </p>
+            </Section>
+            <Section header="Reserved Metabolisms">
+              <p>
+                Any Metabolism points spent during a Project are reserved for the entire duration of the milestone.
+                These points cannot be used or spent again for the rest of the duration and they cannot be refilled or
+                recovered. However, they are not Stress and cannot injure or dissociate you. If another source of Stress
+                reduces a Metabolism capacity below its reserved amount, then the final resolution of the milestone's
+                Challenge is made as if you allocated the remaining capacity instead of the original amount.
+              </p>
+              <p>
+                Only after the completion of the milestone, they can be recovered normally as if you had just spent them
+                normally. You may also abandon the milestone during its duration, and doing so restores the spent
+                Metabolisms instantly, however it also causes a point of Stress to the chosen Metabolism pair and ends
+                the milestone without creating any Progress.
+              </p>
+              <p>
+                Because a milestone reserves Metabolisms and has consequences for being abandoned, it's best to avoid
+                starting a milestone until you are confident you have enough safe downtime.{" "}
+              </p>
+            </Section>
+            <Section header="Project Challenges">
+              <p>
+                Challenges during a Project are always medium Effort. However, the nature of the Project may change the
+                Risk level. The difficulty of Goals is typically transparently known, but can be hidden in some
+                Projects. If the difficulty is hidden, the GM will tell you when you accomplish the Goal.
+              </p>
+              <p>
+                A primarily creative Project, like building a shelter or crafting an object, will be low Risk, you know
+                what you need to accomplish to complete it. A research oriented Project, like investigating a scene or
+                studying a subject may be medium Risk, because you don't know what you don't know. Finally, a primarily
+                social Project is often medium Risk as well, but may have the exact difficulty hidden from you because
+                other minds are involved. Higher Risk is possible, but should only occur in very adverse conditions.
+              </p>
+              <p>
+                While working on a milestone your character is assumed to be making the most of their efforts and
+                available resources, regardless of whether they diligently pace themselves or procrastinate and rush at
+                the end. Therefore, you cannot Prepare, Push Yourself, have Advantage, or have Disadvantage on
+                Challenges that are part of a Project. If you do manage to acquire a specific resource that helps the
+                Project, the GM may reduce the difficulty of a Goal instead of giving advantage.
+              </p>
+            </Section>
+            <Section header="Requirements & Collaborators">
+              <p>
+                Projects sometimes require specialist knowledge, equipment, or facilities. You can only start a
+                milestone of a Project with these requirements if you have a Trait representing the required knowledge
+                and access to the necessary physical resources.
+              </p>
+              <p>
+                If you do not have a required Trait, you can work with a collaborator who does. A collaborator with the
+                Trait you need can allow you to start a milestone, but they must remain with you working the same amount
+                of time as you are for the whole duration. Collaborators do not participate in Challenges related to the
+                Project or add Progress to it, their expertise is just required for you to move forward with it.
+                Nevertheless, they cannot work on any other Projects during this time.
+              </p>
+            </Section>
           </Section>
         </Section>
       </Section>

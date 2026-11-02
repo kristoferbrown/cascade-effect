@@ -120,8 +120,7 @@ function ChapterCharacters() {
               Choose a Physical Origin.
               <ul>
                 <li>
-                  Following this origin's prompts will give you 3 Traits, increase one Physical Metabolism score, and
-                  allow you to adopt one Style.
+                  Following this origin's prompts will give you 3 Traits and increase one Physical Metabolism score.
                 </li>
               </ul>
             </li>
@@ -130,7 +129,7 @@ function ChapterCharacters() {
               <ul>
                 <li>
                   Following this origin's prompts will give you 2 Traits, increase one Physical and one Hidden
-                  Metabolism score, and a rank in a Specialization.
+                  Metabolism score, and give you a rank in a Specialization.
                 </li>
               </ul>
             </li>
@@ -170,8 +169,7 @@ function ChapterCharacters() {
           <p>
             Choose a Physical Origin from the list at the end of this chapter. Once you have chosen, this origin's
             description will give you prompts to follow. Answering the questions in these prompts will guide you in
-            choosing a few Traits to gain. It will also guide you to choose a Physical Metabolism to to increase by 1
-            and a Style to adopt.
+            choosing a few Traits to gain. It will also guide you to choose a Physical Metabolism to to increase by 1.
           </p>
         </Section>
         <Section header="Step 3: Hidden Origin">
@@ -191,8 +189,9 @@ function ChapterCharacters() {
           <p>
             Your Hidden Origin will also provide you a choice of one Specialization to gain. You can ignore any
             prerequisites for the Specialization you gain in this step. It starts at rank 1, but you can spend
-            experience points later to increase the rank. If this Specialization is from an Esoteric Style, you can also
-            induce the Cascade Event event associated with its Style.
+            experience points later to increase the rank, even if you wouldn't otherwise have access to this
+            Specialization. If this Specialization is from an Esoteric Style, you can also induce the Cascade Event
+            event associated with its Style.
           </p>
         </Section>
         <Section header="Choosing Traits">
@@ -215,11 +214,9 @@ function ChapterCharacters() {
               <Crosslink target={linkMap.AdvantageAndDisadvantage}>Traits</Crosslink> chosen at character creation are
               not meant to represent combat proficiency. They will typically not be relevant for standard combat
               actions. For example, a Trait like "Army Marksman" might be relevant in many situations, but it won't help
-              you shoot a gun in the high speed stress and chaos of a real fight. Instead, the proven reflexes needed to
-              improve your combat abilities come from the Styles you choose to adopt. If your character has combat
-              experience, choose a Style that is associated with an attack or defense. Additionally, remember that
-              traits can represent gear and assets instead of skills, so if your character is the type that would
-              plausibly have a small arsenal of combat equipment, take a trait that represents it.
+              you shoot a gun in the high speed stress and chaos of a real fight. Additionally, remember that traits can
+              represent gear and assets instead of skills, so if your character is the type that would plausibly have a
+              small arsenal of combat equipment, take a trait that represents it.
             </p>
           </Section>
         </Section>
@@ -235,10 +232,10 @@ function ChapterCharacters() {
             <p>
               Normal humans typically do not have points in the
               <Crosslink target={linkMap.HiddenMetabolisms}>Hidden Metabolisms</Crosslink>, and starting characters only
-              a single point in one of them. However, this is about to change for your character. Somewhere early after
-              the game has started, ideally during the first session, the characters will have their first contact with
-              the overtly supernatural. This contact will force them to fully realize their connection to their Hidden
-              Body.
+              a single point in one of them. A Metabolism with a score of 0 effectively doesn't exist and cannot be used
+              or dissociated. However, things are about to change for your character. Somewhere early after the game has
+              started, ideally during the first session, the characters will have their first contact with the overtly
+              supernatural. This contact will force them to fully realize their connection to their Hidden Body.
             </p>
             <p>
               At the moment this inciting incident occurs, permanently increase all of your
@@ -287,7 +284,8 @@ function ChapterCharacters() {
               Entanglements and special abilities. As you gain experience, your Hidden Metabolisms will grow rapidly to
               rival, and then exceed your Physical Metabolisms as your abilities become more and more superhuman. Rather
               than choosing to specialize in one side or the other, instead your powers will grow as your two halves
-              become more and more in sync. See chapter 5 for more details on how to use your experience points.
+              become more and more in sync. Consult the Experience and Entanglements chapters for more details on how to
+              use your experience points.
             </p>
           </Section>
         </Section>
@@ -297,8 +295,8 @@ function ChapterCharacters() {
       <Section header="Physical Origins">
         <p>
           Physical Origins represent your character's place in the world. When you choose one, it will also allow you to
-          increase one Physical Metabolism, and allow you to adopt one Style. Then it will provide you with 3 prompts.
-          Answering these prompts will provide guidance for choosing your next
+          increase one Physical Metabolism. Then it will provide you with 3 prompts. Answering these prompts will
+          provide guidance for choosing your next
           <Crosslink target={linkMap.AdvantageAndDisadvantage}>Traits</Crosslink>.
         </p>
         <p>
@@ -320,10 +318,6 @@ function ChapterCharacters() {
                 <p>
                   Choose a Physical Metabolism and increase it by 1. This is the ability you find yourself leaning into
                   most in life.
-                </p>
-                <p>
-                  Choose a Style to adopt by increasing its rank from 0 to 1. In moments of fear or conflict, this is
-                  how you envision springing into action.
                 </p>
               </>
             }
@@ -412,10 +406,6 @@ function ChapterCharacters() {
                 <p>
                   Choose a Physical Metabolism and increase it by 1. This is the ability you rely on when things get
                   tough.
-                </p>
-                <p>
-                  Choose a Style to adopt by increasing its rank from 0 to 1. This is the action you practiced the most
-                  in training or combat, or a strange ability you discovered in the heat of conflict.
                 </p>
               </>
             }
@@ -525,10 +515,6 @@ function ChapterCharacters() {
                   Choose a Physical Metabolism and increase it by 1. This is the ability you've found most useful in
                   your life.
                 </p>
-                <p>
-                  Choose a Style to adopt by increasing its rank from 0 to 1. This is a latent ability you've discovered
-                  or practiced.
-                </p>
               </>
             }
             prompts={
@@ -618,10 +604,6 @@ function ChapterCharacters() {
                 <p>
                   Choose a Physical Metabolism and increase it by 1. This is the ability you've felt is your greatest
                   strength.
-                </p>
-                <p>
-                  Choose a Style to adopt by increasing its rank from 0 to 1. This is the ability you rely on to resolve
-                  the conflicts in your life, or a strange capability you've been experimenting with.
                 </p>
               </>
             }
@@ -747,10 +729,6 @@ function ChapterCharacters() {
                   Choose a Physical Metabolism and increase it by 1. This ability has proven necessary to support
                   yourself.
                 </p>
-                <p>
-                  Choose a Style to adopt by increasing its rank from 0 to 1. This is the ability you use to survive it
-                  challenging situations.
-                </p>
               </>
             }
             prompts={
@@ -821,10 +799,6 @@ function ChapterCharacters() {
                 <p>
                   Choose a Physical Metabolism and increase it by 1. This is the ability has proven necessary to support
                   yourself.
-                </p>
-                <p>
-                  Choose a Style to adopt by increasing its rank from 0 to 1. This is an ability you either practiced
-                  during criminal activities, or when you needed to escape.
                 </p>
               </>
             }
@@ -906,10 +880,6 @@ function ChapterCharacters() {
                   Choose a Physical Metabolism and increase it by 1. You depend on this ability to support yourself and
                   avoid adversity.
                 </p>
-                <p>
-                  Choose a Style to adopt by increasing its rank from 0 to 1. This is an ability that you've discovered
-                  in yourself while dealing with adversity.
-                </p>
               </>
             }
             prompts={
@@ -983,11 +953,6 @@ function ChapterCharacters() {
                 <p>
                   Choose a Physical Metabolism and increase it by 1. Regardless of where it came from in your past, you
                   feel confident in this ability.
-                </p>
-                <p>
-                  Gain the Trait Unknown Style. Once, at any moment during the first time you are involved in combat,
-                  you may choose a Style to adopt by increasing its rank from 0 to 1 and removing this Trait. Something
-                  about this Style just clicks for you, as if you've practiced it before but have no memory of it.
                 </p>
               </>
             }

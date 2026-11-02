@@ -111,22 +111,29 @@ function ChapterExperience() {
             cost 2, 4, or 6 points.
           </p>
           <p>
-            You can buy ranks in any combination of Entanglements you wish, but the first rank of all Styles and
-            Specializations only becomes available after you buy a rank that specifically grants access to them.
+            You can buy ranks in any combination of Entanglements you wish. However, Styles and Specializations are
+            unavailable until the description of and Entanglement grants you access to them.
           </p>
           <p>
-            When you buy a rank in an Entanglement or Style that gives you the first rank in a Specialization, you can
-            choose and gain this rank in the Specialization immediately, or at any later time. Entanglement ranks
-            specifically let you pick a Specialization from either associated Style but only if you have ranks in it, so
-            you can wait to have to get ranks in a Style and before choosing which Specialization you want to pick.
+            When you buy a rank in an Entanglement, its description may grant you a rank in one of its associated Styles
+            or Specializations. This rank is free and does not cost any additional experience points. Once you have a
+            rank in a Style or Specialization, it is unlocked and further ranks can be purchased with experience.
+            Similarly, a Style rank description may give you a rank in a Specialization and this rank does not cost any
+            additional experience. The final rank of each Style also unlocks the remaining Specializations within it for
+            purchase. You can only buy ranks in Styles or Specializations that you have been given the first rank of, or
+            that have been unlocked by acquiring the final rank of their parent Style.
+          </p>
+          <p>
+            When you gain a free rank in a Specialization, you can choose and gain this rank in the Specialization
+            immediately, or at any later time.
           </p>
         </Section>
 
         <Section header="Metabolism Growth">
           <p>As you buy Entanglement ranks, your Metabolism scores will permanently increase.</p>
           <p>
-            The every rank of each Entanglement increases associated Hidden Metabolism score. Improving the physical
-            body is more difficult, do Physical Metabolism scores only increase by acquiring the final rank of an
+            Every rank of each Entanglement increases the associated Hidden Metabolism score. Improving the physical
+            body is more difficult, Physical Metabolism scores only increase by acquiring the final rank of an
             Entanglements associated with it.
           </p>
         </Section>

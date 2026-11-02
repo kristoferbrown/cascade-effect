@@ -97,9 +97,9 @@ function ChapterCombat() {
           </p>
           <p>Normal unentangled humans act more slowly, they only get one action per turn but it can be any type. </p>
           <p>
-            At the start of each turn, all of your current Metabolism values refill a number of points equal to half the
-            Score of each Metabolism. Always round up to a whole number, with a minimum of 1 point regained. Current
-            Metabolism values can never exceed their Capacity.
+            At the start of each turn, including your first turn in a combat, all of your current Metabolism values
+            refill a number of points equal to half the Score of each Metabolism. Always round up to a whole number,
+            with a minimum of 1 point regained. Current Metabolism values can never exceed their Capacity.
           </p>
           <p>
             Rounds last a few seconds, but have no strictly defined duration. The duration of any effect specified in
@@ -262,9 +262,9 @@ function ChapterCombat() {
             <p>
               For your exhale action you attack with a size 2 ranged weapon. You must allocate at least 2 Metabolism
               points to use this weapon. You decide to allocate more than this to get a solid attack in, by spending 3
-              Fight and 1 Far. This allocates 4 Metabolism points, buying you 4 dice to roll. The results are 2, 4, 4,
-              and 5. The 3 successful dice mean 3 points of Progress are created. Add your weapon's size of 2 to the
-              Progress, resulting in 5 total Threat dealt.
+              Fight and 1 Far. This allocates 4 Metabolism points, and your weapon's size of 2 allocates 2 additional
+              bonus points, buying you 6 dice to roll. The results are 2, 2, 3, 4, 4, and 5. The 3 successful dice mean
+              3 points of Progress are created.
             </p>
           </Section>
         </Section>

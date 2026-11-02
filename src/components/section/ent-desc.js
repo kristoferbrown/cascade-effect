@@ -14,16 +14,18 @@ const EntanglementDescription = ({ intro = "", hidMet = "", physMet = "", esoSty
         <>
           <p>Increase your {hidMet} score by 1.</p>
           <p>
-            Whichever style you didn't choose in the previous rank becomes available, you can now spend experience on it
-            to buy ranks.
+            Gain your choice of either the first rank of a Specialization from the Style you chose in rank 1, or the
+            first rank of the Style you didn't choose.
           </p>
-          <p>Gain the first rank of a Specialization from either Style of these Styles you have the first rank of.</p>
         </>,
         <>
           <p>
             Increase your {hidMet} and {physMet} scores by 1.
           </p>
-          <p>Gain the first rank of a Specialization from either Style of these Styles you have the first rank of.</p>
+          <p>
+            Gain the first rank of one Specialization. It can be from either {intStyle} or {esoStyle}, as long as you
+            already have a rank in that Style.
+          </p>
         </>,
       ]}
     />
