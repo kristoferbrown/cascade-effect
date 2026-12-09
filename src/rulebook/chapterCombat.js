@@ -243,8 +243,8 @@ function ChapterCombat() {
             Attack by taking Unarmed, Melee, or Ranged Attack as your exhale action. These actions are described in full
             detail in the Actions chapter, but they are all a medium Risk and Effort Challenge that always requires
             Fight. The attack used determines which Hidden Metabolism is required; Self for unarmed strikes, Near for
-            melee attacks, and Far for ranged attacks. Attack Challenges have a metric Goal to deal Threat, each point
-            of Progress you apply to it inflicts a point of Threat to the target.
+            melee attacks, and Far for ranged attacks. Attack Challenges have a Goal to deal Threat, each point of
+            Progress you apply to it inflicts a point of Threat to the target.
           </p>
           <p>
             Weapons deal additional Threat, but require additional effort to use. If you are using a weapon, the
@@ -274,9 +274,10 @@ function ChapterCombat() {
             Melee, or Ranged Defense reaction that matches the type of attack done to you. The full details of these
             reactions are described in the Actions chapter, but all require you to make a Challenge that is Default
             Effort, but Low Risk. This Challenge requires the pairing of Flight and the same Hidden Metabolism used by
-            the attack. Reaction Challenges have a metric Goal, each point of Progress applied to it lowers the Threat
-            dealt, or a State intensity dealt, by one. Any Threat or State intensity remaining after this reduction
-            becomes Stress that you must distribute between the Metabolisms you used in the reaction.
+            the attack. Every defense reaction Challenges has a Goal called Defense, each point of Progress applied to
+            it lowers the Threat dealt, or a State intensity dealt, by one. Any Threat or State intensity remaining
+            after this reduction becomes Stress that you must distribute between the Metabolisms you used in the
+            reaction.
           </p>
           <p>
             If you are somehow completely prevented from reacting to an attack, you take the full amount of Threat as
@@ -388,11 +389,11 @@ function ChapterCombat() {
             </p>
             <p>
               Obstacles may also introduce risks into movement. The Move action is normally a low Risk and medium Effort
-              Challenge with a single metric Goal indicating how many meters you can move. However, if the desired path
-              crosses an obstacle that presents a risk of failing to traverse it, such as a slippery climb, then the
-              Risk level increases to medium. Similarly, if an obstacle could physically harm you, such as a thorny
-              ticket or razor wire fence, the Effort level increases to high. A truly critical and difficult obstacle
-              can even introduce additional Goal to the Challenge that must be met to enter the space.
+              Challenge with a single Goal indicating how many meters you can move. However, if the desired path crosses
+              an obstacle that presents a risk of failing to traverse it, such as a slippery climb, then the Risk level
+              increases to medium. Similarly, if an obstacle could physically harm you, such as a thorny ticket or razor
+              wire fence, the Effort level increases to high. A truly critical and difficult obstacle can even introduce
+              additional Goal to the Challenge that must be met to enter the space.
             </p>
           </Section>
         </Section>

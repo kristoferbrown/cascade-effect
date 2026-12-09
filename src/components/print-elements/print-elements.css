@@ -28,10 +28,10 @@
     position: relative;
     display: block;
     column-count: 2;
-    column-gap: 3cm;
+    column-gap: 2cm;
     column-fill: auto;
     margin: 0;
-    padding: 3cm;
+    padding: 2cm;
     box-sizing: border-box;
     break-inside: avoid-page;
   }

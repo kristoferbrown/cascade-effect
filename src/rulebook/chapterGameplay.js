@@ -170,11 +170,8 @@ function ChapterGameplay() {
                 instead of pass or fail thresholds. The amount of Progress applied to them directly indicates the
                 quality of the outcome. The more Progress applied, the better the result, with no ceiling. These Goals
                 are commonly used in combat or Challenges where you are competing against or being resisted by someone
-                else.
-              </p>
-              <p>
-                For example, attacking an opponent in combat is a metric Goal. The amount of Progress you apply directly
-                indicates how harmful the attack is.
+                else. Attacking an opponent in combat is an example of a numeric Goal. The amount of Progress you apply
+                directly indicates how harmful the attack is.
               </p>
             </Section>
             <Section header="Multiple Goals">
@@ -219,7 +216,7 @@ function ChapterGameplay() {
                 <li>12: Defuse a bomb in under a minute</li>
               </ul>
               <p>
-                <strong>12 - 18 Superhuman ability is required, but still appears plausible to witnesses</strong>
+                <strong>13 - 18 Superhuman ability is required, but still appears plausible to witnesses</strong>
               </p>
               <ul>
                 <li>14: Reconstruct a crime scene perfectly from a single clue</li>
@@ -1227,12 +1224,12 @@ function ChapterGameplay() {
             </p>
             <p>If you gain the Out of Body state, you lose the Sublimed state.</p>
             <p>
-              You are fully in hidden space, leaving no trace behind in the physical world. You cannot interact with or
-              be sensed by anything in physical space. You can move about hidden space freely, however the physical
-              world casts shadows into the hidden world that impede your movement, depending on what depth layer you are
-              at. Only Hidden Metabolisms and Focus may be used, but Focus can be used in place of any Physical
-              Metabolism. You have both inhale and exhale actions, but they can only be Move, Float, Sink, or the
-              Sublime cascade event.
+              You and anything you were wearing or carrying are fully in hidden space, leaving no trace behind in the
+              physical world. You cannot interact with or be sensed by anything in physical space. You can move about
+              hidden space freely, however the physical world casts shadows into the hidden world that impede your
+              movement, depending on what depth layer you are at. Only Hidden Metabolisms and Focus may be used, but
+              Focus can be used in place of any Physical Metabolism. You have both inhale and exhale actions, but they
+              can only be Move, Float, Sink, or the Sublime cascade event.
             </p>
             <p>
               When you return from this State you suddenly appear in whatever location you moved to while in hidden

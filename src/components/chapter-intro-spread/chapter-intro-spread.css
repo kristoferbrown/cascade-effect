@@ -65,7 +65,7 @@
     margin: 0 0 0 0;
   }
   .ChapterIntroSpreadLeftPage .pageContentLogo {
-    padding: 0 0 0 5vh;
+    padding: 0 0 0 3vw;
   }
   .ChapterIntroSpreadLeftPage h1 {
     top: 0;
@@ -83,7 +83,7 @@
     color: var(--physicalSpace);
   }
   .ChapterIntroSpreadRightPage .pageContentLogo {
-    padding: 0 3vh 0 0;
+    padding: 0 3vw 0 0;
   }
 
   .ChapterIntroSpreadRightPage h1 {
@@ -105,6 +105,6 @@
   }
   .ChapterIntroSpreadPage .logomark-svg {
     transform: none;
-    height: 10cm;
+    height: 5cm;
   }
 }

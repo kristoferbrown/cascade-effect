@@ -1086,8 +1086,8 @@ function ChapterEntanglements() {
           <StyleDescription
             intro={
               <p>
-                The esoteric style of the Focus + Near entanglement increases the effectiveness and adds new
-                capabilities to the Evoke cascade event.
+                The esoteric style of the Fight + Far entanglement increases the effectiveness and adds new capabilities
+                to the Evoke cascade event.
               </p>
             }
             styleName="Evocation"
@@ -1789,7 +1789,7 @@ function ChapterEntanglements() {
           <EventDescription
             eventName="Telekinesis"
             intro="You focus your mind on an object, causing it to move on command."
-            linkTarget={linkMap.AbjurationStyle}
+            linkTarget={linkMap.GravitonertiaStyle}
             description={
               <>
                 <ChallengeParams
@@ -2816,7 +2816,7 @@ function ChapterEntanglements() {
               </p>
             }
             styleName="Bright"
-            rank1Bonus="You can intuitively analyze and precisely enumerate even the hidden aspects of people and the environment. You can know if anyone you encounter has Hidden Metabolisms or Styles, as well as what Style they have the most ranks in. When you encounter an ongoing cascade event, whether it was induced by a person or is naturally occurring, you know precisely what its bounds and effects are."
+            rank1Bonus="You can intuitively analyze the hidden aspects of people and the environment. You can know if anyone you encounter has Hidden Metabolisms or Styles, as well as what Style they have the most ranks in. When you encounter an ongoing cascade event, whether it was induced by a person or is naturally occurring, you know precisely what its bounds and effects are. You are always aware of the presence of any entangled objects in the room."
             associatedAction="Intuition reactions"
           />
           <Section header="Embed Function" isInset>
@@ -3192,7 +3192,7 @@ function ChapterEntanglements() {
             }
             styleName="Alert"
             rank1Bonus="Enemies cannot surprise you. You can act normally in the first round of combat when you are ambushed."
-            associatedAction="Intuition reactions"
+            associatedAction="Perception reactions"
           />
           <Section header="Cold Reading" isInset>
             <SpecializationDescription
@@ -3329,10 +3329,17 @@ function ChapterEntanglements() {
         </Section>
         <Break />
         <Section header="Telethesia Style">
-          <p>
-            The esoteric style of the entanglement of Focus + Far allows your mind to reach out telepathically to
-            connect with other minds or sense remotely.
-          </p>
+          <StyleDescription
+            intro={
+              <p>
+                The esoteric style of the entanglement of Focus + Far allows your mind to reach out telepathically to
+                connect with other minds or sense remotely.
+              </p>
+            }
+            styleName="Telethesia"
+            rank1Bonus="You can induce the Telepathy cascade event."
+            associatedAction="inducing Telepathy events"
+          />
           <EventDescription
             eventName="Telepathy"
             intro="The diffuse bounds of your hidden body reach out over a distance to sense and interface with other minds."

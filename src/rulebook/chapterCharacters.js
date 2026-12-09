@@ -65,8 +65,8 @@ function ChapterCharacters() {
       <Section header="Creating a Character">
         <p>
           The first step of playing the game is to create the character you will play as. The main statistics of a
-          starting character are Metabolisms, Traits, Styles, and Specializations. You will define these values by
-          choosing two Origins.
+          starting character are Metabolisms, Traits, Entanglements, Styles, and Specializations. You will define these
+          values by choosing two Origins.
         </p>
         <Section header="Parts of a Character">
           <p>
@@ -89,16 +89,15 @@ function ChapterCharacters() {
             creation. You will be able to revise them later during play as you get to know the character.
           </p>
           <p>
-            The final aspects of character creation are Styles. Styles are the root of your character's supernatural
-            abilities. Each is part of an Entanglement, a permanent pairing of a Physical Metabolism and a Hidden
-            Metabolism. Each Entanglement contains two Styles, one intuitive that provides combat or sensory bonuses,
-            and one esoteric that provides a minor supernatural ability. Later, your Styles determine what
-            Specializations you will have access to.
+            The final aspects of a character are Entanglements, Styles, and Specializations. Entanglements are the root
+            of your character's supernatural abilities. Each is a permanent pairing of a Physical Metabolism and a
+            Hidden Metabolism. Each Entanglement contains two Styles, one intuitive that improves what your character
+            can already do, and one esoteric that provides a new supernatural ability. Later, your Styles determine what
+            Specializations you will have access to. Specializations further customize and improve on a Style.
           </p>
           <p>
-            Specializations are supernatural abilities your character can learn as they refine the connection between
-            their physical and hidden bodies. Your Hidden Origin will provide you with one Specialization to choose.
-            Later, you can gain ranks in Specializations by spending experience points you gain after playing a session.
+            Your Hidden Origin will provide you with one Specialization to choose during character creation. Later, you
+            can spend experience points to gain ranks in Entanglements, Styles, and Specializations.
           </p>
         </Section>
         <Section header="Step by Step Characters" isInset>
@@ -1092,7 +1091,6 @@ function ChapterCharacters() {
                       Trait representing contact with a mentor with useful skills or access, or subjects you learned
                       from them.
                     </li>
-                    <li></li>
                   </ul>
                 </li>
                 <li>
@@ -1271,7 +1269,7 @@ function ChapterCharacters() {
                       <strong>Everything is alive.</strong> The entity communicated not with words, but by opening your
                       mind to the consciousness of everything around you. Panpsychic awareness is a fundamental feature
                       of reality, every object contains some measure of it. Gain either the Specialization
-                      <SpecializationLink name="Empathy" /> or <SpecializationLink name="Detect Sensorium" />.
+                      <SpecializationLink name="Empath" /> or <SpecializationLink name="Detect Sensorium" />.
                     </li>
                     <li>
                       <strong>Rituals are key.</strong> You summoned the entity via a ritual or it taught you that
@@ -1660,7 +1658,7 @@ function ChapterCharacters() {
                     <li>
                       <strong>You taught yourself empathy.</strong> You can practically feel the minds around you. Gain
                       either the Specialization <SpecializationLink name="Read Mind" /> or
-                      <SpecializationLink name="Sense Mind" />.
+                      <SpecializationLink name="Empath" />.
                     </li>
                   </ul>
                 </li>

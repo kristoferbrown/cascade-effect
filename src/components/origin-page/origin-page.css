@@ -53,7 +53,7 @@
   }
 
   .App .originPageContent {
-    padding: 10cm 0 0 0;
+    padding: 4cm 0 0 0;
     overflow: visible;
     height: 100vh;
     width: 100vw;
@@ -61,19 +61,19 @@
   }
 
   .App .originPageContent .originPageTitle {
-    margin: 0 2cm;
+    margin: 0 1cm;
   }
 
   .App .originPageContent .originPagePreamble {
-    margin: 2cm;
+    margin: 0 1cm;
   }
 
   .App .originPageContent .originPagePrompts {
-    margin: 0 2cm;
+    margin: 0 1cm;
   }
 
   .App .section h5 {
-    margin-bottom: 5mm;
+    margin-bottom: 2mm;
   }
 
   .App .originPagePrompts ol {
@@ -86,7 +86,7 @@
   }
 
   .App .originPagePrompts ol li {
-    width: 31%;
+    width: 32%;
     margin: 0;
     padding: 0;
   }

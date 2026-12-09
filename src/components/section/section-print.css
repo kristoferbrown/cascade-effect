@@ -8,11 +8,12 @@
     counter-reset: page;
   }
   @page {
-    margin: 2cm;
+    size: A4 portrait;
+    margin: 1cm;
     column-fill: auto;
     overflow: hidden;
     @bottom-center {
-      font-size: 1rem;
+      font-size: 0.6rem;
       font-family: "burlingame", "Helvetica Neue", "Verdana", sans-serif;
       content: counter(page);
     }
@@ -28,7 +29,7 @@
     margin: 0;
     padding: 0;
     @bottom-center {
-      font-size: 1rem;
+      font-size: 0.6rem;
       font-family: "burlingame", "Helvetica Neue", "Verdana", sans-serif;
       content: counter(page);
     }
@@ -73,8 +74,7 @@
   .App .sectionChildren.chapterContent {
     column-count: 2;
     column-fill: auto;
-    column-gap: 2cm;
-    /* margin: 0 1cm; */
+    column-gap: 1cm;
     overflow: hidden;
   }
 
@@ -87,15 +87,17 @@
   .App .section p {
     margin: 0 0 3mm 0;
     padding: 0;
-    font-size: 1.3rem;
+    font-size: 0.8rem;
   }
   .App .section li,
   .App .section table {
-    font-size: 1.3rem;
+    font-size: 0.8rem;
   }
 
   .App .section h1.sectionHeader {
     display: none;
+    white-space: wrap;
+    break-after: avoid;
   }
 
   .App .section h2,
@@ -106,32 +108,34 @@
     margin: 0;
     padding: 0;
     position: static;
+    white-space: wrap;
+    break-after: avoid;
   }
 
   .App .section h1 {
-    font-size: 3rem;
+    font-size: 2rem;
     text-align: center;
     margin: 0;
     padding: 0;
   }
   .App .section h2 {
-    font-size: 2.5rem;
+    font-size: 1.6rem;
   }
   .App .section h3 {
-    font-size: 2rem;
+    font-size: 1.4rem;
   }
   .App .section h4 {
-    font-size: 1.8rem;
+    font-size: 1.2rem;
   }
   .App .section h5 {
-    font-size: 1.5rem;
+    font-size: 1rem;
   }
 
   .App .section.depth1.openSection {
     padding: 0;
     position: relative;
     margin: 0;
-    break-after: page;
+    break-after: avoid;
     break-before: page;
   }
 
@@ -147,7 +151,7 @@
 
   .App .section.inset,
   .App .section.classified {
-    padding: 2cm 0.5cm 1cm;
+    padding: 1cm 0.2cm 0.5cm;
     margin: 0 0 1cm 0;
     background: none;
     break-inside: avoid;

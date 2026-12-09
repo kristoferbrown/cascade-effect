@@ -108,7 +108,7 @@
 }
 .pair-bond:after {
   content: "+";
-  font-size: 1.3rem;
+  font-size: 0.8rem;
   left: -6.8px;
   position: absolute;
   top: -2.2px;

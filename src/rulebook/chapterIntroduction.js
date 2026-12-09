@@ -172,7 +172,7 @@ function ChapterIntroduction() {
         </Section>
       </Section>
 
-      <Section header="What is the Cascade Effect?" isInset>
+      <Section header="What is the Cascade Effect?">
         <p>The world and the people within it have a dual nature, split between physical and incorporeal halves.</p>
         <Section header="Duality of Space">
           <p>
@@ -418,7 +418,7 @@ function ChapterIntroduction() {
             Characters are already slightly superhuman at the start. Follow the standard character creation steps
             detailed in the next chapter, but their Inciting Incident and the Metabolism increases it grants have
             already occurred. Therefore, all of your Hidden Metabolism scores should start at 1 before character
-            creation. Your character can start with any weapons legal to civilians. Afterwards, each character gets 3
+            creation. Your character can start with any weapons legal to civilians. Afterwards, each character gets 4
             experience points to spend (or a different amount determined by the
             <Crosslink target={linkMap.TheGameMaster}>GM</Crosslink>).
           </p>
