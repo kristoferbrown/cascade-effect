@@ -567,6 +567,10 @@ function ChapterGameplay() {
               choose any other Metabolism to be the third component. The third Metabolism may be allocated normally, and
               may take Stress the Challenge results in.
             </p>
+            <p>
+              You can also prepare to induce cascade events by spending a few minutes concentrating while inducing them.
+              When an event is Prepared, the maximum amount of Progress you can apply any of its Goals is doubled.
+            </p>
           </Section>
           <Section header="Advantage & Disadvantage">
             <p>

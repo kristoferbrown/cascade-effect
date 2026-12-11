@@ -208,6 +208,10 @@ function ChapterActions() {
             The next cascade event you induce is Prepared. When you induce it, the limits on the amount of Progress you
             can assign to any of its Goals is doubled.
           </p>
+          <p>
+            Outside of combat, you can use Prime to prepare a cascade event immediately before you use it, but doing so
+            takes a minute of concentration.
+          </p>
         </Section>
         <Section header="Rest">
           <p>You take a moment to reorient and catch your breath.</p>

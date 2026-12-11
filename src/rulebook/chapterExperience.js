@@ -163,9 +163,8 @@ function ChapterExperience() {
           <p>
             The amount of Progress needed to induce an event, and the strength of the event, are described its Goals.
             Unlike standard Challenges, the Goals of cascade events are limited by your ability. You cannot spend more
-            Progress on any Goal than your rank in the Style, or double this rank if you used the Prime action to
-            Prepare it.The description of each event explains what effects each Goal will have per point of Progress you
-            apply to it.
+            Progress on any Goal than your rank in the Style, or double this rank if the event is Prepared. The
+            description of each event explains what effects each Goal will have per point of Progress you apply to it.
           </p>
         </Section>
         <Section header="Improving Events">

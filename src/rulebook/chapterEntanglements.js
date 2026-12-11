@@ -499,7 +499,7 @@ function ChapterEntanglements() {
               </p>
             }
             styleName="Smooth"
-            rank1Bonus="When anyone uses the Move action to enter or exit the area within 1 meter of you, you may Counterattack. Free movement from any action other than Move does not trigger this response. When you Counterattack, the original attacker takes Threat equal to your Smooth rank and must make the appropriate reaction. Specializations in this style add additional Counterattack effects and triggers."
+            rank1Bonus="Once each time anyone uses the Move action to enter or exit the area within 1 meter of you, you may Counterattack. Free movement from any action other than Move does not trigger this response. When you Counterattack, the original attacker takes Threat equal to your Smooth rank and must make the appropriate reaction. Specializations in this style add additional Counterattack effects and triggers."
             associatedAction="Melee Attack actions"
           />
           <Section header="Ambidexterity" isInset>
@@ -2410,7 +2410,7 @@ function ChapterEntanglements() {
               </p>
             }
             styleName="Confident"
-            rank1Bonus="When you use the Prime action, the Progress limits on the Prepared event are tripled instead of doubled."
+            rank1Bonus="When a cascade event is Prepared, the maximum amount of Progress you can apply to any of its Goals is tripled instead of doubled."
             associatedAction="Willpower reactions"
           />
 
@@ -3354,11 +3354,10 @@ function ChapterEntanglements() {
                   goals={["Influence", "Participants"]}
                 />
                 <p>
-                  Select a number of willing Participants within a number of meters equal to Range. For the rest of the
-                  scene, you and all participants can communicate telepathically. This communication is undetectable to
-                  outsiders, and inducing the event is subtle and not noticed by witnesses. Telepathic communication
-                  occurs at a slightly faster speed and bandwidth than normal speech, but still requires a shared
-                  language.
+                  Select a number of willing Participants you can see. For the rest of the scene, you and all
+                  participants can communicate telepathically. This communication is undetectable to outsiders, and
+                  inducing the event is subtle and not noticed by witnesses. Telepathic communication occurs at a
+                  slightly faster speed and bandwidth than normal speech, but still requires a shared language.
                 </p>
                 <p>
                   Progress you apply to the Influence Goal may be split up, assigning any portion of it to any targets
@@ -3497,19 +3496,18 @@ function ChapterEntanglements() {
                 <>
                   <p>You can use Influence to control a few non-mammalian animals. </p>
                   <p>
-                    When you do, choose a number of qualifying animals you can see equal to Influence within Range. You
-                    control the actions of these animals for the rest of the scene, even if they leave Range. You may
-                    give them commands as an inhale action.
+                    When you do, choose a number of qualifying animals you can see equal to Influence. You control the
+                    actions of these animals for the rest of the scene. You may give them commands as an inhale action.
                   </p>
                 </>,
                 <>
                   <p>You can use Influence to control a single earth animal or non-entangled human. </p>
                   <p>
-                    When you do, choose a single qualifying target you can see within Range, any Influence assigned to
-                    other targets is lost. The target must make a Willpower reaction, if this reaction fails to exceed
-                    the amount of Influence assigned to them, you gain control. If the target is human, ordering it to
-                    take any action uses your inhale action and you take a point of Stress to Focus at the start of each
-                    of your turns until you relinquish control as a non-action.
+                    When you do, choose a single qualifying target you can see, any Influence assigned to other targets
+                    is lost. The target must make a Willpower reaction, if this reaction fails to exceed the amount of
+                    Influence assigned to them, you gain control. If the target is human, ordering it to take any action
+                    uses your inhale action and you take a point of Stress to Focus at the start of each of your turns
+                    until you relinquish control as a non-action.
                   </p>
                 </>,
               ]}
@@ -3554,22 +3552,26 @@ function ChapterEntanglements() {
               intro={<p>You can examine the thoughts and memories of others.</p>}
               ranks={[
                 <>
-                  <p>You can use Influence to read minds.</p>
+                  <p>You can use the Influence Goal to read minds.</p>
                   <p>
-                    When you do, any target you assigned Influence to must make a Willpower reaction. If this reaction
-                    doesn't beat the amount of Influence on them you and all Participants can read the target's surface
-                    thoughts and internal monologue for the rest of the scene.
+                    When you do, any target you assigned Influence to must make a Willpower reaction with medium Effort
+                    and Risk. If this reaction fails to beat Influence Goal, you have successfully read their mind and
+                    all Participants can read the target's surface thoughts and internal monologue for the rest of the
+                    scene.
+                  </p>
+                  <p>
+                    If you fail to read the target's mind, you can try again once with Disadvantage a few moments later.
+                    After this attempt, you cannot try again for the rest of the scene.
                   </p>
                 </>,
                 <p>
-                  When you successfully use Influence to read a target's mind, their short term memories can be read by
-                  you or any Participant. This includes recent events and things that have been on the target's mind
-                  earlier in the day.
+                  When you successfully read a target's mind, their short term memories can be read by you or any
+                  Participant. This includes recent events and things that have been on the target's mind earlier in the
+                  day.
                 </p>,
                 <>
                   <p>
-                    When you successfully use Influence to read a target's mind, any Participant can access their long
-                    term memories.
+                    When you successfully read a target's mind, any Participant can access their long term memories.
                   </p>
                   <p>
                     The greater the difference between Influence and the target's reaction, the deeper the memories you
